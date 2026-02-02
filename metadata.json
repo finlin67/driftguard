@@ -1,0 +1,5 @@
+{
+  "name": "DriftGuard",
+  "description": "An AI Performance & Drift Alerts dashboard visualizing real-time model accuracy and data drift.",
+  "requestFramePermissions": []
+}
